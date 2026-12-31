@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>WebRobot browser validation</title>
+<style>
+  body { font: 20px system-ui; padding: 36px; background: #edf6f7; color: #173b45; }
+  button { font: inherit; padding: 14px 24px; background: #176b87; color: white; border: 0; border-radius: 8px; }
+  #count { font-size: 44px; color: #176b87; }
+  #hidden { display: none; }
+</style>
+<h1>WebRobot browser validation</h1>
+<p>This local page checks rendering and page-scoped input only.</p>
+<button id="increment">Increment counter</button>
+<p id="count">0</p>
+<a id="hidden" href="/hidden-link">Hidden test link</a>
+<p>Login reuse on Douyin or Xiaohongshu requires a separate real-site check.</p>
+<script>
+  let count = 0;
+  document.querySelector('#increment').addEventListener('click', () => {
+    document.querySelector('#count').textContent = String(++count);
+  });
+</script>

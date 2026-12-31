@@ -1,0 +1,4 @@
+# Local archive/downloader environment verified on Python 3.13.5.
+httpx==0.28.1
+pillow==13.0.0
+av==19.0.2

@@ -1,0 +1,58 @@
+# Python environments and caches
+.venv/
+venv/
+asr-env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node dependencies and generated builds
+node_modules/
+dist/
+build/
+
+# Runtime data, models, sessions and logs (at any depth)
+data/
+models/
+runtime/
+logs/
+downloads/
+browser_data/
+browser_profiles/
+browser_state/
+output/
+.playwright-cli/
+*_user_data_dir/
+*.log
+*.part
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local secrets; template files remain trackable
+.env
+.env.*
+!.env.example
+cookies*.json
+cookies*.txt
+storage_state*.json
+
+# Local reading notes and cross-project inventories
+/docs/research/
+/docs/douyin-and-research.md
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

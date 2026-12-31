@@ -1,0 +1,17 @@
+{
+  "project": "https://github.com/iFurySt/open-browser-use",
+  "version": "1.1.0",
+  "release": "https://github.com/iFurySt/open-browser-use/releases/tag/v1.1.0",
+  "assets": [
+    {
+      "name": "open-browser-use-cli-1.1.0-windows-amd64.zip",
+      "sha256": "4a75cf4a258d8631e281dad586047d97134001b0fb9a19338a7c618c482ae3e2",
+      "extract_to": "bin"
+    },
+    {
+      "name": "open-browser-use-chrome-extension-1.1.0.zip",
+      "sha256": "1f092e384740a0b192de70720fe3661fb0d4a6abaf84a3ddf14af71968868de4",
+      "extract_to": "extension"
+    }
+  ]
+}

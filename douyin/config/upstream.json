@@ -1,0 +1,9 @@
+{
+  "name": "MediaCrawler",
+  "repository": "https://github.com/NanmiCoder/MediaCrawler.git",
+  "revision": "4d629b52eddef9c53b5e9a52b76ec4a64383b494",
+  "local_cache": "runtime/upstream/MediaCrawler",
+  "license": "NON-COMMERCIAL LEARNING LICENSE 1.1; see upstream LICENSE",
+  "status": "source_fetched_not_installed_or_run",
+  "checked_date": "2026-11-16"
+}

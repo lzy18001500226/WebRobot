@@ -1,0 +1,35 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>WebRobot isolated headless validation</title>
+<style>
+  body { font: 22px system-ui; padding: 44px; background: #eaf7f3; color: #123c35; }
+  body.b { background: #fff1da; color: #4b3010; }
+  h1 { font-size: 38px; }
+  #counter { font-size: 72px; margin: 24px 0; }
+  button { font: inherit; padding: 16px 28px; background: #17634d; color: white; border: 0; border-radius: 12px; }
+  .b button { background: #84521b; }
+  .note { max-width: 950px; }
+</style>
+<h1 id="identity"></h1>
+<p class="note">This browser belongs to the agent. Your normal Edge is a separate browser instance.</p>
+<p id="counter"></p>
+<button id="increment">Increment counter</button>
+<p id="freshness"></p>
+<p id="persistence"></p>
+<p class="note">Local fixture only: this verifies page capture, browser input and local storage. It does not verify Douyin login or CAPTCHA completion.</p>
+<script>
+  const name = new URL(location.href).searchParams.get('page') === 'B' ? 'B' : 'A';
+  document.body.className = name.toLowerCase();
+  document.title = 'WebRobot task page ' + name;
+  document.querySelector('#identity').textContent = 'TASK PAGE ' + name + ' | HEADLESS EDGE';
+  const key = 'webrobot-owned-fixture-count-' + name;
+  let count = Number(localStorage.getItem(key) || '0');
+  const redraw = () => document.querySelector('#counter').textContent = String(count);
+  redraw();
+  document.querySelector('#increment').addEventListener('click', event => {
+    localStorage.setItem(key, String(++count));
+    redraw();
+    document.querySelector('#persistence').textContent = 'Last click trusted: ' + event.isTrusted + ' | Saved locally: ' + count;
+  });
+  setInterval(() => document.querySelector('#freshness').textContent = 'Live page time: ' + new Date().toISOString(), 500);
+</script>
